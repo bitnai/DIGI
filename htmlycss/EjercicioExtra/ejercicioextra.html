@@ -10,12 +10,11 @@
             box-sizing: border-box;
         }
 
-        li {
-            list-style-type: none;
-            margin: 5px;
-        }
-        main div * {
-            width: fit-content;
+        body{
+            height: auto;
+            background-color: #0b1026;
+            color: #e6eaff;
+            font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
         }
 
         header {
@@ -23,20 +22,13 @@
             top: 0;
             z-index: 10;
             width: 10%;
+            padding: 10px;
+            background-color: #171d3b;
         }
 
-        body{
-            margin: 0;
-            padding: 0;
-            height: auto;
-            background-color: #0b1026;
-            color: #e6eaff;
-            font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
-        }
-
-        header, main{
-            float: left;
-            height: 90%;
+        li {
+            list-style-type: none;
+            margin: 5px;
         }
 
         main div{
@@ -53,7 +45,7 @@
             background-color: #171d3b;
         }
 
-        footer a {
+        footer a, header a{
             color: #b9c7ff;
             text-decoration: none;
         }
@@ -73,20 +65,16 @@
             color: #d0aaff;
         }
 
-        header a {
-            color: #b9c7ff;
-            text-decoration: none;
-        }
-
-        header{
-            padding: 10px;
-            background-color: #171d3b;
-        }
         header a:hover, footer a:hover {
             color: #ffffff;
             text-shadow: 0 0 5px #6daaff;
         }
 
+        .separador{
+            text-align: center;
+            color: #6daaff;
+            margin: 15px 0;
+        }
     </style>
 </head>
 
@@ -110,9 +98,7 @@
 
         <p>En mi tiempo libre me gusta <strong>leer sobre astronomía, dibujar y escribir</strong>. Son actividades que me gustan hacer desde hace años y me relajan bastante en general.</p>
 
-        <p>También disfruto mucho jugando a <strong>videojuegos</strong>, concretamente indies o RPGs. Me considero una persona <strong>introvertida y curiosa</strong>.</p>
-    </div>
-
+        <p>También disfruto mucho jugando a <strong>videojuegos</strong>, concretamente indies o RPGs. Me considero una persona <strong>introvertida.</strong></p>
     </div>
 
     <div id="experiencia">
@@ -147,9 +133,7 @@
                     <li>CSS</li>
                 </ul>
             </li>
-            <br>
-            <p>✧ · ✦ · ✧</p>
-            <br>
+            <li class="separador">✧ · ✦ · ✧</li>
             <li>
                 <h3>Galería de dibujos</h3>
                 <p>Diseño de una galería web donde poder mostrar diferentes dibujos e ilustraciones</p>
@@ -160,9 +144,7 @@
                     <li>JavaScript</li>
                 </ul>
             </li>
-            <br>
-            <p>✧ · ✦ · ✧</p>
-            <br>
+            <li class="separador">✧ · ✦ · ✧</li>
             <li>
                 <h3>Base de datos de videojuegos</h3>
                 <p>Creación de una pequeña base de datos para guardar información sobre videojuegos</p>
@@ -183,7 +165,6 @@
         <li><a href="https://github.com/bitnai" target="_blank">GitHub</a></li>
         <li><a href="https://seim.esemtia.net/moodle/login/index.php" target="_blank">Esemtia</a></li>
         <li><a href="https://open.spotify.com/intl-es/" target="_blank">Spotify</a></li>
-        <li><a href=../../index.html class="enlace">Página Principal</a></li>
     </ul>
     <p>✦ · . ☾ . · ✧ · . ✦ . ·</p>
 </footer>

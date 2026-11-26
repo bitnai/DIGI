@@ -1,52 +1,66 @@
 body{
-    background: linear-gradient(180deg, #e0ebfa 0%, #b2ccf2 50%, #003069 100%);
+    background: linear-gradient(180deg, #ddf8ff 0%, #91dceb 35%, #087e9b 75%, #063b66 100%);
     background-attachment: fixed;
     font-family: Century, serif;
     color: steelblue;
     text-align:center;
     padding:1.5rem;
     margin:0;
-    overflow: hidden;
 }
+
+p{
+    color: #287d96;
+    font-size: 17px;
+}
+
+h1 {
+    color: #075477;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
 .enlace{
     font-weight: bold;
-    color:dodgerblue;
+    color:#087e9b;
     text-decoration: none;
+    padding: 10px;
 }
+
 .enlace:hover{
+    color: #063B66;
     text-decoration: underline;
-    text-decoration-thickness: 3px;
+    text-decoration-thickness: 2px;
 }
 
 hr{
-    line-height:3px;
-    border-color: steelblue;
-    border-style:solid;
-    text-align:center;
-    margin:0 auto 30px auto;
+    border-color: #087E9B;
+    border-style: solid;
+    margin: 30px auto;
 }
 
 .menu{
-    text-align:center;
-    display:flex;
-    gap:50px;
+    text-align: center;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
 }
 
 .menu li{
-    list-style: disc;
+    list-style: none;
 }
 
 .unidad {
-    border: 2px solid #4a89bd;
+    border: 2px solid #36b8c5;
     padding: 1rem;
     margin: 2rem auto;
     border-radius: 40px;
-    width: 100%;
-    max-width: fit-content;
+    width: 90%;
+    max-width: 900px;
+    background-color: rgb(224 235 250 / 0.19);
 }
 
 .unidad h3 {
-    color: #4a89bd;
+    color: #087e9b;
     text-align: center;
     margin-top: 10px;
 }
@@ -56,4 +70,14 @@ hr{
     justify-content: center;
     gap: 30px;
     padding-left: 0;
+}
+
+footer > p{
+    color: #baecff;
+    font-size: 15px;
+    margin-top: 35px;
+}
+
+#separador{
+    font-size:14px;
 }
